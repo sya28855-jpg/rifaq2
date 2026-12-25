@@ -1,0 +1,15 @@
+{
+  "name": "رِفقة | حفظ القرآن الكريم",
+  "short_name": "رِفقة",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#106350",
+  "background_color": "#f5f8f5",
+  "icons": [
+    { "src": "./assets/images/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "./assets/images/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
